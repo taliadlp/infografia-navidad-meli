@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Infografía: Campaña de Navidad Mercado Libre Perú</title>
+    <!-- Carga de Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Carga de html2canvas para la descarga de imagen -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+    <!-- Configuración de Tailwind para colores MeLi y fuente Inter -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'meli-yellow': '#ffe600',
+                        'meli-black': '#000000',
+                        // Se agrega un azul oscuro para el Header (como el logo de MeLi)
+                        'meli-blue-dark': '#3483fa', 
+                        'meli-gray-dark': '#2d3748',
+                        'meli-gray-vdark': '#1a202c',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <!-- Fuente Inter de Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+    <style>
+        /* Estilos generales */
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f5f5f5; /* Fondo Gris Muy Claro (Ajuste #1) */
+            color: #1a202c; /* Texto Gris Muy Oscuro (Ajuste #2 para legibilidad) */
+            scroll-behavior: smooth;
+        }
+
+        /* Utilidad para el separador amarillo */
+        .yellow-divider {
+            height: 4px;
+            width: 80px;
+            background-color: #ffe600;
+            margin: 1rem auto;
+            border-radius: 9999px;
+        }
+
+        /* Estilo para tarjetas interactivas */
+        .data-card {
+            transition: all 0.3s ease-in-out;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+        }
+        .data-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 15px -3px rgba(255, 230, 0, 0.3), 0 4px 6px -2px rgba(255, 230, 0, 0.05);
+        }
+
+        /* Iconos SVG base - Simple y estilizado */
+        .icon-lg { width: 32px; height: 32px; fill: none; stroke-width: 2; }
+        
+        /* Ocultar el botón y el footer antes de la captura (CSS) */
+        .hide-for-capture { display: none !important; }
+    </style>
+</head>
+<body class="p-4 md:p-8">
+
+    <!-- 1. CABECERA PRINCIPAL (Ajustada para ancho completo, sin borde, sin sombra, sin redondeo) -->
+    <header id="top" class="text-center mb-12 py-8 bg-meli-yellow">
+        <!-- Ícono eliminado según la solicitud -->
+        <h1 class="text-4xl md:text-6xl font-extrabold mt-4 tracking-tight" style="color: #000000;">
+            Algo que SÍ Llega
+        </h1>
+        <!-- Subtítulo ajustado -->
+        <p class="text-xl md:text-2xl font-semibold mt-2 text-meli-blue-dark">
+            Campaña Navidad 2025 MPE
+        </p>
+    </header>
+
+    <!-- INTRODUCCIÓN (Título y Texto Introductorio Ajustados) -->
+    <section class="mb-16 text-center max-w-4xl mx-auto">
+        <!-- Título ajustado -->
+        <h2 class="text-3xl font-bold mb-4 text-meli-black">¡Estrategia 360° para un mayor impacto!</h2>
+        <!-- 2. Texto Introductorio ajustado para la negrita (usando <strong>) -->
+        <p class="text-lg text-gray-700">
+            Equipo, les compartimos este plan de medios que maximizará nuestra presencia y capitalizará la temporada navideña. 
+            El alcance y crecimiento en inversión busca que el mensaje de <strong>"Regalos que sí llegan"</strong> sea visto por toda la ciudad. 
+            ¡Aquí el detalle del despliegue!
+        </p>
+        <div class="yellow-divider"></div>
+    </section>
+
+    <!-- 1. ESTRATEGIA: OBJETIVOS CLAROS -->
+    <section id="estrategia" class="mb-16">
+        <h2 class="text-3xl font-bold text-center mb-8 text-meli-black">1. Estrategia: Objetivos Claros, Impacto Masivo</h2>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <!-- Duración (Ajuste en acotación) -->
+            <div class="data-card bg-meli-gray-dark p-6 rounded-xl text-center">
+                <svg class="icon-lg mx-auto mb-3 text-meli-yellow" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
+                </svg>
+                <h3 class="text-xl font-bold mb-2 text-meli-yellow">Duración</h3>
+                <p class="text-sm font-semibold text-gray-200">Del 08 al 22 de Diciembre.</p>
+                <!-- Acotación ajustada -->
+                <p class="text-xs text-gray-400 mt-2">Del 11 al 13 comunicaremos 12/12 Ofertas Navideñas.</p>
+            </div>
+            <!-- Inversión (Ajuste en texto) -->
+            <div class="data-card bg-meli-gray-dark p-6 rounded-xl text-center">
+                <svg class="icon-lg mx-auto mb-3 text-meli-yellow" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2c1.657 0 3 .895 3 2s-1.343 2-3 2v1m-1-5h2m-2 2h2m-8 9h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2z" />
+                </svg>
+                <h3 class="text-xl font-bold mb-2 text-meli-yellow">Inversión (S/)</h3>
+                <p class="text-2xl font-extrabold text-white">S/ 1.18M</p>
+                <!-- Texto ajustado -->
+                <p class="text-sm font-semibold text-meli-yellow">+41% YoY</p>
+            </div>
+            <!-- Alcance -->
+            <div class="data-card bg-meli-gray-dark p-6 rounded-xl text-center">
+                <svg class="icon-lg mx-auto mb-3 text-meli-yellow" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />
+                </svg>
+                <h3 class="text-xl font-bold mb-2 text-meli-yellow">Alcance y Frecuencia</h3>
+                <p class="text-sm font-semibold text-gray-200">87% Alcance | +4 Frecuencia</p>
+                <p class="text-xs text-gray-400 mt-2">Impactaremos a 6.7M peruanos, con fuerte foco en Lima.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. CREATIVIDAD: MENSAJES QUE VENDEN (Ajustes en títulos y contenido) -->
+    <section id="creatividad" class="mb-16 max-w-4xl mx-auto">
+        <h2 class="text-3xl font-bold text-center mb-8 text-meli-black">2. Creatividad: Mensajes que Resuenan</h2>
+        <div class="bg-meli-gray-vdark p-8 rounded-xl border border-meli-gray-dark shadow-lg">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <!-- Mensaje Principal (Ajustes) -->
+                <div>
+                    <!-- Título ajustado -->
+                    <h3 class="text-2xl font-extrabold mb-3 text-meli-yellow">Envíos rápidos</h3>
+                    <ul class="space-y-2 text-lg text-gray-200 list-disc list-inside">
+                        <li>
+                            <span class="font-bold">"En Navidad los regalos SÍ llegan"</span> (Resolviendo el insight: en navidad no llegamos a nada, pero ML sí).
+                        </li>
+                        <li>
+                            <span class="font-bold">"Envíos en 24 horas"</span>
+                        </li>
+                    </ul>
+                    <!-- Sugerencias Visuales Principales eliminadas -->
+                </div>
+                <!-- Mensaje Secundario / 12/12 (Ajustes) -->
+                <div>
+                    <h3 class="text-2xl font-extrabold mb-3 text-meli-yellow">Mensaje de Ofertas y 12/12</h3>
+                    <ul class="space-y-2 text-lg text-gray-200 list-disc list-inside">
+                        <li>
+                            <span class="font-bold">Hasta 50% de Descuento</span> (Incentivo clave).
+                        </li>
+                        <li>
+                            <span class="font-bold">Día 12/12:</span> Descuento + Cuotas sin interés + Cupones exclusivos.
+                        </li>
+                    </ul>
+                    <!-- Sugerencias Visuales Principales eliminadas -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. MIX DE MEDIOS: PLAN 360° (Ajustes en título y colores) -->
+    <section id="medios" class="mb-16">
+        <!-- Título ajustado -->
+        <h2 class="text-3xl font-bold text-center mb-8 text-meli-black">3. Mix de medios</h2>
+        
+        <!-- Contenedor del Gráfico de Proporciones (simulado con Flex/Grid) (Ajuste de colores) -->
+        <div class="max-w-4xl mx-auto mb-10 p-6 bg-meli-gray-vdark rounded-xl shadow-inner">
+            <h3 class="text-2xl font-bold text-center mb-4 text-meli-yellow">Distribución de Inversión por Medio</h3>
+            <div class="flex flex-wrap items-center justify-center gap-4 text-sm font-bold">
+                <!-- TV: Amarillo MeLi -->
+                <span class="p-2 rounded-lg bg-meli-yellow text-meli-black">TV: 46%</span> 
+                <span class="p-2 rounded-lg bg-blue-600">Digital: 43%</span>
+                <span class="p-2 rounded-lg bg-green-600">OOH: 6%</span>
+                <!-- Radio: Gris Oscuro -->
+                <span class="p-2 rounded-lg bg-meli-gray-dark text-white">Radio: 5%</span> 
+            </div>
+        </div>
+
+        <!-- Detalle del Mix de Medios (Ajuste de colores y eliminación de sugerencia visual) -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 max-w-6xl mx-auto">
+            
+            <!-- TV (Color ajustado) -->
+            <div class="data-card bg-meli-yellow p-5 rounded-xl text-meli-black hover:bg-yellow-400">
+                <div class="flex items-center mb-3">
+                    <svg class="icon-lg mr-3" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M15 10l4.553-2.276A1 1 0 0121 8.618v6.764a1 1 0 01-1.447.894L15 14M5 18h8a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z" />
+                    </svg>
+                    <h3 class="text-2xl font-bold">TV (46%)</h3>
+                </div>
+                <p class="text-xs font-semibold mb-2">Spots en Canales Clave:</p>
+                <ul class="text-sm space-y-1 list-disc list-inside">
+                    <li>Latina (2), América TV (4), ATV (9).</li>
+                    <li>Menciones especiales en: Esto es Guerra, Mande quien mande, América Espectáculos.</li>
+                </ul>
+            </div>
+            
+            <!-- Digital -->
+            <div class="data-card bg-blue-600 p-5 rounded-xl text-white hover:bg-blue-700">
+                <div class="flex items-center mb-3">
+                    <svg class="icon-lg mr-3" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z" />
+                    </svg>
+                    <h3 class="text-2xl font-bold">Digital (43%)</h3>
+                </div>
+                <p class="text-xs font-semibold mb-2">Plataformas y Streamings:</p>
+                <ul class="text-sm space-y-1 list-disc list-inside">
+                    <li>Meta, Tiktok, Youtube, Google.</li>
+                    <li>Menciones en streamings: Ouke (Entretenimiento), A Presión (Deporte), Guapotes (Entretenimiento).</li>
+                </ul>
+            </div>
+
+            <!-- OOH -->
+            <div class="data-card bg-green-600 p-5 rounded-xl text-white hover:bg-green-700">
+                <div class="flex items-center mb-3">
+                    <svg class="icon-lg mr-3" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M9 21V10a1 1 0 011-1h4a1 1 0 011 1v11M3 6h18a1 1 0 011 1v12a2 2 0 01-2 2H4a2 2 0 01-2-2V7a1 1 0 011-1z" />
+                    </svg>
+                    <h3 class="text-2xl font-bold">OOH (6%)</h3>
+                </div>
+                <p class="text-xs font-semibold mb-2">Pantallas Digitales en:</p>
+                <ul class="text-sm space-y-1 list-disc list-inside">
+                    <li>Jockey Plaza.</li>
+                    <li>Real Plaza Salaverry.</li>
+                    <li>Plaza San Miguel.</li>
+                    <li>Real Plaza Primavera.</li>
+                </ul>
+            </div>
+            
+            <!-- Radio (Color ajustado) -->
+            <div class="data-card bg-meli-gray-dark p-5 rounded-xl text-white hover:bg-gray-800">
+                <div class="flex items-center mb-3">
+                    <svg class="icon-lg mr-3" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M18.364 5.636a9 9 0 00-12.728 0m12.728 0a9 9 0 01-12.728 0m0 0L3 8m18 0l-3.364-2.364M12 10a2 2 0 100 4 2 2 0 000-4z" />
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M12 21a9 9 0 009-9H3a9 9 0 009 9z" />
+                    </svg>
+                    <h3 class="text-2xl font-bold">Radio (5%)</h3>
+                </div>
+                <p class="text-xs font-semibold mb-2">Emisoras de Alta Sintonía:</p>
+                <ul class="text-sm space-y-1 list-disc list-inside">
+                    <li>Radio Disney, Studio 92, Oxígeno.</li>
+                    <li>Onda Cero, Panamericana, La Karibeña.</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. DESPLIEGUE DE ASSETS: LA CARA DE LA CAMPAÑA (Ajuste de Aspect Ratio en GIFs verticales) -->
+    <section id="assets" class="mb-16">
+        <h2 class="text-3xl font-bold text-center mb-8 text-meli-black">4. Despliegue de Assets: La Cara de la Campaña</h2>
+        <p class="text-center text-lg max-w-3xl mx-auto mb-10 text-gray-700">
+            Hemos preparado un set de piezas dinámicas y de alto impacto. Aquí una muestra de lo que veremos al aire.
+        </p>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-6xl mx-auto">
+            
+            <!-- Spot de TV (Horizontal - mantiene h-48) -->
+            <div class="data-card bg-meli-gray-dark p-4 rounded-xl">
+                <h3 class="text-xl font-bold mb-2 text-meli-yellow">Spot de TV</h3>
+                <img src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExMnRxbDNkdzVuOXloOHMybmU5dWh0enlhNnpwcmNvdms0cW5lZ3JyYyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/6PVCnKbBYqaizuQrOs/giphy.gif" 
+                     alt="Spot de TV regular de la campaña Algo que Sí Llega" class="w-full h-48 object-cover rounded-lg mb-3">
+                <p class="text-sm text-gray-300">Nuestra pieza maestra, enfocada en la promesa de entrega para la Navidad.</p>
+            </div>
+
+            <!-- Spot TV 12/12 (Horizontal - mantiene h-48) -->
+            <div class="data-card bg-meli-gray-dark p-4 rounded-xl">
+                <h3 class="text-xl font-bold mb-2 text-meli-yellow">Spot TV 12/12</h3>
+                <img src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExcnRudW1xeXU2d2c3NHlkMGRxZng2b25sam4wMmtkZHZveXloNWVzZCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/RwphUVUn8cyBIRD0z0/giphy.gif" 
+                     alt="Spot de TV especial para el 12/12 con foco en ofertas" class="w-full h-48 object-cover rounded-lg mb-3">
+                <p class="text-sm text-gray-300">Dedicado a comunicar los beneficios de Descuentos, Cuotas y Cupones.</p>
+            </div>
+
+            <!-- Pantalla OOH (Horizontal - mantiene h-48) -->
+            <div class="data-card bg-meli-gray-dark p-4 rounded-xl">
+                <h3 class="text-xl font-bold mb-2 text-meli-yellow">Pantalla OOH</h3>
+                <img src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExNzdpNWNub2frNDRpZHV0cjlpNHBmZXUyc2NuNzFtOGprY3I3ZW45NyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/xo2MwUKrXz2akWdnTJ/giphy.gif" 
+                     alt="Pantalla OOH digital de Mercado Libre" class="w-full h-48 object-cover rounded-lg mb-3">
+                <p class="text-sm text-gray-300">Pieza dinámica de alto impacto en los principales Centros Comerciales.</p>
+            </div>
+
+            <!-- Spot Digital (Vertical - ajustado a h-72 y object-contain) -->
+            <div class="data-card bg-meli-gray-dark p-4 rounded-xl">
+                <h3 class="text-xl font-bold mb-2 text-meli-yellow">Spot Digital</h3>
+                <img src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExODV6eGxpbmRsbmhmdzhiNnQ3aXN2YTluOGUxaHpvNWMzNGlsZGZjMiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/gDfg9qKRTncXgnj0vs/giphy.gif" 
+                     alt="Spot digital para plataformas Meta, TikTok y Google" class="w-full h-72 object-contain rounded-lg mb-3 bg-gray-900">
+                <p class="text-sm text-gray-300">Versiones adaptadas para consumo rápido en Meta, TikTok y YouTube.</p>
+            </div>
+
+            <!-- Spot Killers (Vertical - ajustado a h-72 y object-contain. GIF corregido) -->
+            <div class="data-card bg-meli-gray-dark p-4 rounded-xl">
+                <h3 class="text-xl font-bold mb-2 text-meli-yellow">Spot Killers</h3>
+                <img src="https://media.giphy.com/media/RDNnlaGCSlWMSnPL6S/giphy.gif" 
+                     alt="Spot Killers de la campaña de Navidad" class="w-full h-72 object-contain rounded-lg mb-3 bg-gray-900">
+                <p class="text-sm text-gray-300">Piezas cortas y contundentes para asegurar la frecuencia de nuestro mensaje logístico.</p>
+            </div>
+            
+            <!-- Content Creators (Vertical - ajustado a h-72 y object-contain) -->
+            <div class="data-card bg-meli-gray-dark p-4 rounded-xl">
+                <h3 class="text-xl font-bold mb-2 text-meli-yellow">Content Creators</h3>
+                <img src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExYThsdG5ua2Zkb3J6ZnB3ZnQyeTVmcjhoZ2dkYTlkNDJhN2ZmanVtcyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/q17PlOyWOlZVy2fXgK/giphy.gif" 
+                     alt="Ejemplo de mención de Mercado Libre con creadores de contenido" class="w-full h-72 object-contain rounded-lg mb-3 bg-gray-900">
+                <p class="text-sm text-gray-300">Activaciones orgánicas y menciones en programas digitales populares (Ouke, A Presión, Guapotes).</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. INNOVACIONES: EXPERIENCIA AL SIGUIENTE NIVEL -->
+    <section id="innovaciones" class="mb-16 max-w-4xl mx-auto">
+        <h2 class="text-3xl font-bold text-center mb-8 text-meli-black">5. Innovaciones: Llevando la Experiencia al Siguiente Nivel</h2>
+        <div class="space-y-6">
+            
+            <!-- Innovación 1: Esto es Guerra -->
+            <div class="data-card bg-meli-gray-dark p-6 rounded-xl border-l-4 border-meli-yellow flex items-start">
+                <div class="p-3 bg-meli-yellow rounded-full mr-4 flex-shrink-0">
+                    <svg class="icon-lg text-meli-black" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M14.594 13.094l2.12-2.12a4 4 0 00-5.657-5.657l-2.12 2.12m-2.12 2.12l2.12-2.12A4 4 0 0110.88 16.31l2.12 2.12m-6.364-2.12l-1.414 1.414M18.784 5.216l-1.414 1.414" />
+                    </svg>
+                </div>
+                <div>
+                    <h3 class="text-2xl font-bold mb-1 text-meli-yellow">Juego Especial en "Esto es Guerra"</h3>
+                    <p class="text-lg text-gray-200">
+                        <span class="font-bold">Activación Única:</span> Un juego completamente personalizado donde el set se vestirá totalmente de amarillo Mercado Libre, 
+                        maximizando la recordación y asociación de marca.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Innovación 2: Circuito OOH -->
+            <div class="data-card bg-meli-gray-dark p-6 rounded-xl border-l-4 border-meli-yellow flex items-start">
+                <div class="p-3 bg-meli-yellow rounded-full mr-4 flex-shrink-0">
+                    <svg class="icon-lg text-meli-black" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+                    </svg>
+                </div>
+                <div>
+                    <h3 class="text-2xl font-bold mb-1 text-meli-yellow">Circuito de 90 Pantallas Digitales OOH</h3>
+                    <p class="text-lg text-gray-200">
+                        <span class="font-bold">Máximo Tránsito:</span> Circuito exclusivo de 90 pantallas digitales en centros comerciales, 
+                        aprovechando el alto flujo de consumidores durante el período festivo.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONCLUSIÓN (Tarjeta Amarilla) -->
+    <div class="text-center py-8 bg-meli-yellow rounded-xl mt-12 mb-0" id="conclusion-block">
+        <p class="text-3xl font-extrabold text-meli-black">
+            Estamos listos para ganar en Navidad
+        </p>
+    </div>
+    
+    <!-- Botón de Descarga JPG (Añadido) -->
+    <div id="download-button-container" class="text-center mt-8 mb-8">
+        <button id="download-jpg-button" onclick="downloadInfographicAsJPG()" class="px-6 py-3 bg-meli-blue-dark text-white font-bold rounded-full uppercase tracking-wider hover:bg-blue-700 transition duration-300 shadow-lg">
+            Descargar Infografía (JPG)
+        </button>
+    </div>
+
+    <!-- LEGAL / PIE DE PÁGINA (Fuera de la card amarilla) -->
+    <footer class="text-center mt-4 pb-4 text-xs text-gray-500">
+        <p>Infografía creada con IA por el equipo de Marketing.</p>
+    </footer>
+
+    <!-- JavaScript para desplazamiento suave y descarga (Ajustado) -->
+    <script>
+        const downloadInfographicAsJPG = () => {
+            const bodyElement = document.body;
+            const buttonContainer = document.getElementById('download-button-container');
+            const footerElement = document.querySelector('footer');
+
+            // 1. Ocultar elementos de la UI (botón y pie de página) antes de la captura
+            buttonContainer.classList.add('hide-for-capture');
+            footerElement.classList.add('hide-for-capture');
+
+            // 2. Capturar el cuerpo completo
+            window.scrollTo(0, 0);
+
+            html2canvas(bodyElement, {
+                useCORS: true,
+                scale: 2, // Aumentar la escala para mejor calidad de imagen
+                backgroundColor: '#f5f5f5', // Asegurar que el fondo se capture correctamente
+            }).then(canvas => {
+                // 3. Restaurar la visibilidad de los elementos de la UI
+                buttonContainer.classList.remove('hide-for-capture');
+                footerElement.classList.remove('hide-for-capture');
+                
+                // 4. Convertir el canvas a URL de datos
+                const imageURL = canvas.toDataURL("image/jpeg", 0.9); // Calidad JPEG al 90%
+
+                // 5. Crear un enlace temporal para la descarga
+                const a = document.createElement('a');
+                a.href = imageURL;
+                a.download = 'meli_infografia_navidad.jpg';
+                
+                // 6. Simular el clic para iniciar la descarga
+                document.body.appendChild(a);
+                a.click();
+                document.body.removeChild(a);
+            }).catch(error => {
+                // Asegurar que los elementos se muestren de nuevo incluso si hay error
+                buttonContainer.classList.remove('hide-for-capture');
+                footerElement.classList.remove('hide-for-capture');
+                console.error('Error al generar la imagen:', error);
+                alert('Hubo un error al descargar la infografía. Intenta de nuevo.');
+            });
+        };
+
+        // Existing smooth scroll function
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
